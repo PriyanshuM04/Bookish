@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Ignore .csv
+*.csv
+
+# Ignore specific files
+hindi_authors.txt
+fetch_books.py
