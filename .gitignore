@@ -228,3 +228,4 @@ __marimo__/
 # Ignore specific files
 hindi_authors.txt
 fetch_books.py
+data/processed/llm_cache.json
